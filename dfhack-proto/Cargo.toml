@@ -25,4 +25,4 @@ quote = "1.0.18"
 prettyplease = "0.2.4"
 syn = "2.0.15"
 proc-macro2 = "1.0.56"
-protoc-fetcher = "0.1"
+protoc-fetcher = { git = "https://github.com/dwmuller/protoc-fetcher.git", branch = "zip-security-update" }
